@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <title>مدیریت کاربران | تمرین Object.entries</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📋 سیستم مدیریت کاربران</h1>
+
+    <div class="buttons">
+      <button onclick="showKeys()">نمایش فقط نام‌ها</button>
+      <button onclick="showValues()">نمایش فقط مشخصات</button>
+      <button onclick="renderTable()">نمایش جدول کامل</button>
+    </div>
+
+    <div class="form">
+      <h3>➕ افزودن کاربر جدید</h3>
+      <input type="text" id="name" placeholder="نام کاربر" />
+      <input type="number" id="age" placeholder="سن" />
+      <input type="text" id="city" placeholder="شهر" />
+      <button onclick="addUser()">ثبت</button>
+    </div>
+
+    <div id="outputBox" class="output-box" style="display: none;"></div>
+
+    <table id="userTable" style="display: none;">
+      <thead>
+        <tr>
+          <th>نام</th>
+          <th>سن</th>
+          <th>شهر</th>
+          <th>عملیات</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
